@@ -1,0 +1,124 @@
+body {
+  margin-top: 48px;
+  background: #eac891;
+}
+
+h1 { font-family: Futura, "Trebuchet MS", Arial, sans-serif;
+  font-size: 36px;
+  font-style: normal;
+  font-variant: normal;
+  font-weight: 700;
+  line-height: 40px;
+  color: #ae431e;
+  text-align: center;
+}
+h2 { font-family: Futura, "Trebuchet MS", Arial, sans-serif;
+  font-size: 24px;
+  font-style: normal;
+  font-variant: normal;
+  font-weight: 700;
+  line-height: 28px;
+  color:#dc6b2b;
+  text-align: center;
+}
+h3 { font-family: Futura, "Trebuchet MS", Arial, sans-serif;
+  font-size: 22px;
+  font-style: normal;
+  font-variant: normal;
+  font-weight: 700;
+  line-height: 26px;
+  color:#dc6b2b;
+  text-align: center;
+  margin: 0px;
+}
+p { font-family: Futura, "Trebuchet MS", Arial, sans-serif;
+  font-size: 20px;
+  font-style: normal;
+  font-variant: normal;
+  font-weight: 400;
+  line-height: 24px;
+  max-width: 80%;
+  text-align: center;
+  color: #8a863b;
+  margin: auto;
+  min-width: 75vw;
+}
+
+img {
+  display: block;
+  width: 200px;
+  margin: 50px auto 50px auto;
+}
+
+a {
+  font-family: Futura, "Trebuchet MS", Arial, sans-serif;
+  font-size: 22px;
+  font-style: normal;
+  font-variant: normal;
+  font-weight: 700;
+  line-height: 15.4px;
+  color: #ae431e;
+  text-decoration: none;
+  padding: 10px 14px;
+  border-radius: 10px;
+  transition: 0.35s ease;
+  text-align: center;
+  width: auto;
+  background-color:#e3c088;
+  box-shadow: 5px 5px 8px rgba(126, 110, 91, 0.1) inset, -1px -1px 4px #f5d7a6da inset ;
+}
+
+.website {
+  display: block;
+  width: fit-content;
+  margin: auto;
+  padding: 16px;
+}
+
+.btn:hover {
+  color:#706d33;
+  background-color:#ffe1b5;
+  box-shadow: 5px 5px 8px#ffc25f3b inset, -1px -1px 4px  rgba(125, 71, 5, 0.331) inset, 2px 2px 4px  rgba(125, 71, 5, 0.331) ;
+  transform: scale(1.025);
+}
+ul {
+  list-style-type: none;
+  text-align: center;
+  padding-left: 0px;
+  padding-top: 20px;
+}
+
+li {
+  margin: auto;
+  display: inline-block;
+  margin: 5px;
+  transition: 0.35s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  li .btn {
+    animation: none;
+  }
+
+}
+
+li:hover{
+  transform: scale(1.05);
+}
+
+#profile {
+  border-radius: 10%;
+  box-shadow: 0px 0px 12px rgba(0,0,0,0.40);
+}
+
+.card {
+  display: block;
+  background-color: #f5d7a6;
+  width: 75%;
+  padding: 48px;
+  margin: auto auto 28px auto;
+  border-radius: 48px;
+  min-width: 200px;
+  max-width: min-content;
+  box-shadow: 5px 5px 8px rgba(255, 149, 19, 0.077) inset, 10px 10px 20px rgba(0,0,0,0.075), -5px -5px 8px rgba(120, 74, 18, 0.1) inset;
+}
